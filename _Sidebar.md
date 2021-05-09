@@ -1,1 +1,2 @@
-[Installation](Installation) * [Functions](Functions)
+- [Installation](Installation)
+- [Functions](Functions)
