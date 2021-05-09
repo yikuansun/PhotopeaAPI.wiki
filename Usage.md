@@ -1,1 +1,0 @@
-Download [photopea.min.js](https://github.com/yikuansun/PhotopeaAPI/photopea.min.js) and add it to the head of your HTML document, or in the body before your main JS script.
