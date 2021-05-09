@@ -1,1 +1,1 @@
-Welcome to the PhotopeaAPI documentation wiki!
+Welcome to the photopea.js documentation wiki!
